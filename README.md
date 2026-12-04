@@ -1,7 +1,7 @@
 <h1 align="center">Gabriel Belisario</h1>
 
 <p align="center">
-  <b>AI Engineer</b> · Production AI agents and MCP servers for B2B SaaS<br>
+  <b>AI Engineer</b> · Custom AI agents and engineering autopilot for B2B SaaS<br>
   In your stack: .NET, Python, TypeScript/Node.js, Go.<br>
   Guardrails, evals and fail-closed controls from day one.
 </p>
@@ -57,13 +57,15 @@
 
 ## 🤝 Work with me
 
-Fixed scope, fixed price, directly with me.
+Start with an Assessment sized to your codebase, then build in two-week sprints you can reprioritize or stop. Directly with me.
 
 | Engagement | Scope | Price |
 |---|---|---|
-| **[Agent-Ready Assessment](https://gabrielbels.github.io/assessment.html)** | 5 business days: top 3 AI use cases, reference architecture, risk review, eval plan | **US$2,500** |
-| **MCP Server Sprint** | 3–4 weeks: a production MCP server over your existing APIs | from **US$7,500** |
-| **Fractional AI Engineer** | Ongoing agents and MCP work | from **US$1,800/mo** |
+| **[Agent-Ready Assessment](https://gabrielbels.github.io/assessment.html)** | Where AI agents pay off in your product, operations or engineering workflow: architecture, risk review, eval plan and a fixed quote for the build | from **US$2,500** |
+| **[Engineering Autopilot](https://gabrielbels.github.io/#autopilot)** | AI agents take your approved tickets to merged pull requests: implement, independent review, fix and test gate, several tickets in parallel | from **US$4,000/sprint** |
+| **[Custom AI agents](https://gabrielbels.github.io/#custom-agents)** | RAG agents, autonomous agents, assistants, chatbots and MCP servers, built for your workflow | from **US$4,000/sprint** |
+| **Fractional AI Engineer** | Ongoing agent work, eval regression and cost control | from **US$1,800/mo** |
+| **Custom project** | Something bigger or different, scoped with you | **on request** |
 
 Free: **[the 8-point Agent-Ready checklist](https://gabrielbels.github.io/agent-ready-checklist.html)** I run before an agent or MCP server goes live.
 
