@@ -1,0 +1,80 @@
+<h1 align="center">Gabriel Belisario</h1>
+
+<p align="center">
+  <b>AI Engineer</b> · Production AI agents and MCP servers for B2B SaaS<br>
+  In your stack: .NET, Python, TypeScript/Node.js, Go.<br>
+  Guardrails, evals and fail-closed controls from day one.
+</p>
+
+<p align="center">
+  <a href="https://gabrielbels.github.io"><img alt="Website" src="https://img.shields.io/badge/website-gabrielbels.github.io-4338ca?style=for-the-badge"></a>
+  <a href="https://www.linkedin.com/in/gabrielbels/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-gabrielbels-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:gabriel.mhb@gmail.com"><img alt="Email" src="https://img.shields.io/badge/email-gabriel.mhb%40gmail.com-111827?style=for-the-badge&logo=gmail&logoColor=white"></a>
+</p>
+
+---
+
+## 🚀 Featured work
+
+| Project | What it is | Proof |
+|---|---|---|
+| **[Integridens](https://gabrielbels.github.io/case-study-integridens.html)** | AI agents in production at a dental-insurance billing SaaS I co-founded. The model navigates; deterministic code does everything that has to be exact. | Zero claim statuses set by hand · statements read from PDF automatically · zero reviews triggered by hand · US$0.21 per agent run |
+| **Mira** | Autonomous AI engineering agent I built: picks up tickets, investigates the codebase, writes the change in an isolated worker and opens the pull request. | Deterministic kernel holds every permission · independent AI review gates each PR · people only approve the merge |
+| **[Integricode](https://github.com/GabrielBels/integricode)** | AI pull-request reviewer in .NET 10 on Microsoft Agent Framework. A finding is published only if it points at a real changed line and quotes the requirement. | [Catches an off-by-one that 8 passing tests missed →](https://github.com/GabrielBels/integricode-demo/pull/1) |
+| **[agent-ready-mcp-dotnet](https://github.com/GabrielBels/agent-ready-mcp-dotnet)** | Reference MCP server in .NET 10 for agent-ready B2B products. | Tenant isolation · fail-closed writes · PII-free audit · 93 tests and offline evals in CI |
+
+## 🛡️ How I build AI features
+
+> **The model proposes; code decides.** Amounts, permissions and findings are checked in plain code before anyone sees them.
+
+- 🔒 **Untrusted input stays data.** Tickets, pull requests, emails and web pages never become instructions.
+- ⛔ **Off by default, fail closed.** New actions start disabled; a run that doesn't add up stops.
+- 📏 **Evals before release.** A model change is a measured decision, not a hope.
+- 🔁 **Provider-agnostic.** Azure OpenAI, OpenAI and Anthropic behind one `IChatClient`.
+
+## 📈 Production impact
+
+| | |
+|---|---|
+| **99% failures → reliable** | Reworked a failing saga into an event-driven flow that handles thousands of concurrent provisioning requests |
+| **500+ instances** | Migrated customer-specific services into a multi-tenant clustered architecture with demand-based scaling |
+| **−95% manual work** | Built migration automation for comparison and merging during platform adoption |
+| **−70% latency** | Redesigned the DataLoader strategy of a GraphQL permission layer |
+| **−90% infra cost** | Modernized .NET Framework 4.7.2 to .NET 9 on Docker, Linux and PostgreSQL |
+| **5 min → 40 s** | Re-engineered a 300k-record CSV ingestion pipeline |
+| **7,000+ tests · 37 analyzer rules** | Keep Integridens safe to change with continuous deployment |
+
+## 🤝 Work with me
+
+Fixed scope, fixed price, directly with me.
+
+| Engagement | Scope | Price |
+|---|---|---|
+| **[Agent-Ready Assessment](https://gabrielbels.github.io/assessment.html)** | 5 business days: top 3 AI use cases, reference architecture, risk review, eval plan | **US$2,500** |
+| **MCP Server Sprint** | 3–4 weeks: a production MCP server over your existing APIs | from **US$7,500** |
+| **Fractional AI Engineer** | Ongoing agents and MCP work | from **US$1,800/mo** |
+
+Free: **[the 8-point Agent-Ready checklist](https://gabrielbels.github.io/agent-ready-checklist.html)** I run before an agent or MCP server goes live.
+
+## 🧰 Toolbox
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Microsoft Agent Framework](https://img.shields.io/badge/Microsoft_Agent_Framework-0078D4?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP_C%23_SDK-111827?style=flat-square)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-0078D4?style=flat-square)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_+_pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![MassTransit](https://img.shields.io/badge/MassTransit-1E3A8A?style=flat-square)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
