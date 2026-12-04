@@ -18,10 +18,21 @@
 
 | Project | What it is | Proof |
 |---|---|---|
-| **[Integridens](https://gabrielbels.github.io/case-study-integridens.html)** | AI agents in production at a dental-insurance billing SaaS I co-founded. The model navigates; deterministic code does everything that has to be exact. | Zero claim statuses set by hand · statements read from PDF automatically · zero reviews triggered by hand · US$0.21 per agent run |
+| **[Integridens](https://gabrielbels.github.io/case-study-integridens.html)** | AI agents in production at a dental-insurance billing SaaS I co-founded. The model navigates; deterministic code does everything that has to be exact. | Zero claim statuses set by hand · every agent run reports to Discord, with screenshots on failure · zero reviews triggered by hand · 800+ tests on the agent pipeline · US$0.21 per agent run |
 | **Mira** | Autonomous AI engineering agent I built: picks up tickets, investigates the codebase, writes the change in an isolated worker and opens the pull request. | Deterministic kernel holds every permission · independent AI review gates each PR · people only approve the merge |
 | **[Integricode](https://github.com/GabrielBels/integricode)** | AI pull-request reviewer in .NET 10 on Microsoft Agent Framework. A finding is published only if it points at a real changed line and quotes the requirement. | [Catches an off-by-one that 8 passing tests missed →](https://github.com/GabrielBels/integricode-demo/pull/1) |
 | **[agent-ready-mcp-dotnet](https://github.com/GabrielBels/agent-ready-mcp-dotnet)** | Reference MCP server in .NET 10 for agent-ready B2B products. | Tenant isolation · fail-closed writes · PII-free audit · 93 tests and offline evals in CI |
+
+## 🤖 AI agents I run in production
+
+| | |
+|---|---|
+| **1,600+ statements** | Pulled from 9 insurer portals by AI agents in two months |
+| **99.2%** | Of 31,000+ claim records ingested without error |
+| **−24% denied value** | Billed value denied by insurers since adoption (21% → 16%) |
+| **63 tickets** | Taken from approved spec to merged pull request by agents in 3 weeks, up to 9 at once |
+| **15× pull requests** | Merged per week since agents run implement, review, fix and merge (3.8 → 57) |
+| **34 posts** | Published on LinkedIn and Instagram by agents in 8 weeks, each approved by a person |
 
 ## 🛡️ How I build AI features
 
